@@ -1,8 +1,9 @@
 FROM alpine:latest
 
-COPY . .
+RUN mkdir -p /opt/bin
+COPY ./entrypoint.sh /opt/bin
 
-RUN chmod +x ./entrypoint.sh
+RUN chmod +x /opt/bin/entrypoint.sh
 
-ENTRYPOINT ["./entrypoint.sh"]
+ENTRYPOINT ["/opt/bin/entrypoint.sh"]
 
