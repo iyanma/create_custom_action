@@ -12,7 +12,7 @@ jobs:
       - name: Run with a custom message
         uses: ./
         with:
-          env_message: This is a different message
+          message: This is a different message
 
       - name: Run without the input
         uses: ./
