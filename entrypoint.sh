@@ -1,6 +1,7 @@
 #!/bin/sh
 
-ENV_MESSAGE="${MESSAGE:-No input given :(}"
+printf 'INPUT_MESSAGE=<%s>\n' "$INPUT_MESSAGE"
+ENV_MESSAGE="${INPUT_MESSAGE:-No input given :(}"
 
 printf "Hello from docker!\n\n"
 
