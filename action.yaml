@@ -1,0 +1,16 @@
+name: test-scout
+description: >
+  An action created to veryfy the way action inputs are passed as
+  environment variables
+runs:
+  using: docker
+  image: Dockerfile
+author: iyanma
+inputs:
+  env_message:
+    description: The param to be passed as an env var.
+    required: false
+    default: "This message has been set by the action"
+branding:
+  icon: search
+  color: blue
