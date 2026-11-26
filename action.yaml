@@ -7,7 +7,7 @@ runs:
   image: Dockerfile
 author: iyanma
 inputs:
-  env_message:
+  message:
     description: The param to be passed as an env var.
     required: false
     default: "This message has been set by the action"
