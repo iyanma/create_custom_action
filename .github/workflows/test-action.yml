@@ -1,0 +1,19 @@
+name: Test action
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Run with a custom message
+        uses: ./
+        with:
+          env_message: This is a different message
+
+      - name: Run without the input
+        uses: ./
+
